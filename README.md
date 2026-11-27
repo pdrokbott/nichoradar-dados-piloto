@@ -23,7 +23,7 @@ O piloto ordena 10 categorias de SaaS por um **score de oportunidade**, que favo
 ## Limitações conhecidas
 
 - A saturação é uma extrapolação de poucos dias de amostra para o período inteiro.
-- *artificial-intelligence* e *productivity* bateram no teto de 18 páginas da coleta. O valor 43.800 é um piso, não uma medição.
+- *artificial-intelligence*, *productivity* e *developer-tools* bateram no teto de 18 páginas da coleta antes de cobrir os cinco dias previstos. Os valores de saturação delas (43.800, 43.800 e 32.850) são pisos, não medições.
 - O público do Product Hunt é formado por early adopters de tecnologia e não representa o mercado como um todo.
 - O resultado muda conforme o proxy de demanda. Com a Wikipedia no lugar da tração, quem entra no quadrante é *health-and-fitness*, e não *analytics*.
 
