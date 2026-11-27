@@ -1,0 +1,11 @@
+categoria,saturacao,lanc_por_dia,sat_exata,dias_amostra,tracao_upvotes,tracao_comentarios,amostra,artigo_wiki,demanda,demanda_crescente,crescimento_pct,meses_coletados
+artificial-intelligence,43800.0,120.0,False,3,16.5667,3.0083,360,Artificial_intelligence,981874.75,True,96.7806,12
+no-code,2085.7143,5.7143,False,7,4.25,1.375,40,No-code_development_platform,5103.9167,False,-13.8389,12
+analytics,4380.0,12.0,False,5,15.0,2.5667,60,Analytics,11471.4167,True,10.295,12
+fintech,7300.0,20.0,False,5,4.25,1.06,100,Financial_technology,20887.5,False,-14.3333,12
+marketing,14600.0,40.0,False,5,7.68,1.65,200,Digital_marketing,64594.6667,False,-15.8284,12
+health-and-fitness,8760.0,24.0,False,5,7.425,1.2167,120,Physical_fitness,24579.0,False,-15.8175,12
+design-tools,11680.0,32.0,False,5,7.0062,1.6313,160,Graphic_design,36010.9167,False,-36.0233,12
+education,11680.0,32.0,False,5,3.9062,1.2563,160,Educational_technology,21864.5,False,-31.2479,12
+developer-tools,32850.0,90.0,False,4,13.0722,2.3278,360,Programming_tool,4027.9167,False,-4.1532,12
+productivity,43800.0,120.0,False,3,10.4444,2.1194,360,Productivity_software,3968.1667,True,18.8428,12
